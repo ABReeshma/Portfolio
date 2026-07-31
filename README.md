@@ -4,7 +4,7 @@ A modern personal portfolio website built using **React**, **Vite**, and **Tailw
 
 ## 🌐 Live Demo
 
-Coming Soon 🚀
+https://abreeshma-portfolio.vercel.app
 
 ---
 
