@@ -1,16 +1,95 @@
-# React + Vite
+# 💙 A B Reeshma - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal portfolio website built using **React**, **Vite**, and **Tailwind CSS** to showcase my projects, technical skills, and software engineering journey.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Coming Soon 🚀
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Responsive Design
+- Modern White & Blue UI
+- Smooth Scrolling Navigation
+- About Me Section
+- Technical Skills
+- Featured Projects
+- Contact Section
+- Resume Download
+- GitHub, LinkedIn & LeetCode Links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React
+- Tailwind CSS
+- Vite
+- JavaScript
+
+---
+
+## 📂 Featured Projects
+
+### 🤖 AI Resume Analyzer
+
+An AI-powered resume analysis platform that evaluates resumes using ATS scoring, extracts skills, and provides intelligent feedback to improve resume quality.
+
+### 🤝 SkillSwap
+
+A mentorship platform where students can learn new skills from mentors through secure request-based interactions.
+
+### 🌱 UpLift
+
+A motivational web application that encourages productivity through daily quotes, goal tracking, and streak management.
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/ABReeshma/Portfolio.git
+```
+
+Navigate into the project
+
+```bash
+cd Portfolio
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📬 Contact
+
+**A B Reeshma**
+
+📧 Email: abreeshma6002@gmail.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/reeshma-ab-094907321/
+
+💻 GitHub:
+https://github.com/ABReeshma
+
+🧩 LeetCode:
+https://leetcode.com/u/abreeshma/
+
+---
+
+⭐ If you like this project, consider giving it a star!
