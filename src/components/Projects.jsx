@@ -1,43 +1,39 @@
+
 import React from "react";
-import {
-  FaGithub,
-  FaExternalLinkAlt,
-  FaStar,
-} from "react-icons/fa";
+import { FaGithub, FaStar } from "react-icons/fa";
 
 const featuredProject = {
-  title: "AI Resume Analyzer",
+  title: "SkillSwap",
   description:
-    "An AI-powered Resume Analyzer that evaluates resumes using ATS scoring, extracts skills, provides detailed feedback, and helps candidates improve their chances of getting shortlisted. Built with a modern full-stack architecture and designed to solve real-world recruitment problems.",
-  image: "/projects/resume-analyzer.png",
+    "A mentorship platform where students can learn new skills from mentors. Includes authentication, role-based access, mentorship requests, and a clean dashboard experience.",
+  image: "/projects/skillswap.png",
   tech: [
     "React",
-    "Tailwind CSS",
     "Spring Boot",
     "Java",
     "MySQL",
+    "JWT",
     "REST API",
-    "Gemini AI",
   ],
-  github: "https://github.com/ABReeshma/AI-Resume-Analyzer",
-  demo: "#",
+  github: "https://github.com/ABReeshma/skillswap",
 };
 
 const projects = [
   {
-    title: "SkillSwap",
+    title: "AI Resume Analyzer",
     description:
-      "A mentorship platform where students can learn new skills from mentors. Includes authentication, role-based access, mentorship requests, and a clean dashboard experience.",
-    image: "/projects/skillswap.png",
+      "An AI-powered Resume Analyzer that evaluates resumes using ATS scoring, extracts skills, provides detailed feedback, and helps candidates improve their chances of getting shortlisted. Built with a modern full-stack architecture and designed to solve real-world recruitment problems.",
+    image: "/projects/resume-analyzer.png",
     tech: [
       "React",
+      "Tailwind CSS",
       "Spring Boot",
       "Java",
       "MySQL",
-      "JWT",
       "REST API",
+      "Gemini AI",
     ],
-    github: "https://github.com/ABReeshma/skillswap",
+    github: "https://github.com/ABReeshma/AI-Resume-Analyzer",
   },
   {
     title: "UpLift",
@@ -61,13 +57,26 @@ const TechBadge = ({ tech }) => (
   </span>
 );
 
+const GitHubButton = ({ link }) => (
+  <a
+    href={link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-6 py-3 font-semibold text-white transition duration-300 hover:bg-blue-600"
+  >
+    <FaGithub />
+    GitHub
+  </a>
+);
+
 const Projects = () => {
   return (
     <section
       id="projects"
-      className="pt-19 pb-16  bg-[#F5F8FF] border-y border-slate-200"
+      className="pt-19 pb-16 bg-[#F5F8FF] border-y border-slate-200"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
+
         {/* Heading */}
         <div className="text-center">
           <p className="text-sm font-bold uppercase tracking-[0.35em] text-blue-600">
@@ -84,16 +93,17 @@ const Projects = () => {
           </p>
         </div>
 
-        {/* Featured Project */}
+        {/* Featured Project - SkillSwap */}
         <div className="mt-20 overflow-hidden rounded-3xl border border-blue-100 bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
           <div className="grid lg:grid-cols-2">
+
             {/* Image */}
             <div className="flex items-center justify-center bg-gradient-to-br from-blue-50 via-white to-blue-100 p-10">
               <img
-  src={featuredProject.image}
-  alt={featuredProject.title}
-  className="max-h-80 object-contain"
-/>
+                src={featuredProject.image}
+                alt={featuredProject.title}
+                className="max-h-80 object-contain"
+              />
             </div>
 
             {/* Content */}
@@ -111,35 +121,16 @@ const Projects = () => {
                 {featuredProject.description}
               </p>
 
-              {/* Tech */}
+              {/* Tech Stack */}
               <div className="mt-8 flex flex-wrap gap-3">
                 {featuredProject.tech.map((item) => (
-                  <TechBadge
-                    key={item}
-                    tech={item}
-                  />
+                  <TechBadge key={item} tech={item} />
                 ))}
               </div>
 
-              {/* Buttons */}
-              <div className="mt-10 flex flex-wrap gap-4">
-                <a
-                  href={featuredProject.github}
-                   target="_blank"
-                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-6 py-3 font-semibold text-white transition duration-300 hover:bg-slate-800"
-                >
-                  <FaGithub />
-                  GitHub
-                </a>
-
-                <a
-                  href={featuredProject.demo}
-                  className="inline-flex items-center gap-2 rounded-xl border-2 border-blue-600 px-6 py-3 font-semibold text-blue-600 transition duration-300 hover:bg-blue-600 hover:text-white"
-                >
-                  <FaExternalLinkAlt />
-                  Coming Soon
-                </a>
+              {/* GitHub */}
+              <div className="mt-10">
+                <GitHubButton link={featuredProject.github} />
               </div>
             </div>
           </div>
@@ -155,10 +146,10 @@ const Projects = () => {
               {/* Image */}
               <div className="flex h-56 items-center justify-center bg-gradient-to-br from-blue-50 via-white to-blue-100 p-6">
                 <img
-  src={project.image}
-  alt={project.title}
-  className="h-full w-full rounded-2xl object-contain p-4"
-/>
+                  src={project.image}
+                  alt={project.title}
+                  className="h-full w-full rounded-2xl object-contain p-4"
+                />
               </div>
 
               {/* Content */}
@@ -171,32 +162,22 @@ const Projects = () => {
                   {project.description}
                 </p>
 
-                {/* Tech */}
+                {/* Tech Stack */}
                 <div className="mt-6 flex flex-wrap gap-2">
                   {project.tech.map((item) => (
-                    <TechBadge
-                      key={item}
-                      tech={item}
-                    />
+                    <TechBadge key={item} tech={item} />
                   ))}
                 </div>
 
-                {/* Button */}
+                {/* GitHub */}
                 <div className="mt-8">
-                  <a
-                    href={project.github}
-                     target="_blank"
-                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 font-semibold text-white transition duration-300 hover:bg-blue-600"
-                  >
-                    <FaGithub />
-                    GitHub
-                  </a>
+                  <GitHubButton link={project.github} />
                 </div>
               </div>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );
