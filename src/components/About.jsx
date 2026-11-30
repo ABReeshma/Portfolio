@@ -65,7 +65,7 @@ function About() {
               </p>
 
               <p className="font-semibold mt-2">
-                CGPA : 8.69
+                CGPA : 8.60
               </p>
 
             </div>
