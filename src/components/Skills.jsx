@@ -45,6 +45,7 @@ const skillCategories = [
       "Postman",
       "VS Code",
       "IntelliJ IDEA",
+      "Docker",
     ],
   },
   {
